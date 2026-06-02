@@ -1,0 +1,56 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Coverage
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Binary name
+blog-api
+/blog-api
+
+# Vendor (если используете)
+vendor/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Migration files (если генерируете бинарные миграции)
+*.db
+*.sqlite
